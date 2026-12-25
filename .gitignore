@@ -1,0 +1,6 @@
+state-pairing/
+sdk_token
+pairing.json
+identity.json
+__pycache__/
+*.pyc
