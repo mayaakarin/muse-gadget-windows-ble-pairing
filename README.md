@@ -3,6 +3,8 @@
 Pair a Windows PC with the Muse app over BLE, without WSL and without the
 Windows Bluetooth stack.
 
+![How it works](windows-ble-pairing-mechanism-v11.png)
+
 This tool is only the pairing entrance. It creates a connection set:
 
 - `identity.json`

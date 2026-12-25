@@ -3,6 +3,8 @@
 WSLもWindows標準Bluetoothスタックも使わず、Windows PCをMuseアプリと
 BLEペアリングします。
 
+![仕組み](windows-ble-pairing-mechanism-v11.png)
+
 これはペアリング入口だけの道具です。作るのは接続情報一式です。
 
 - `identity.json`
